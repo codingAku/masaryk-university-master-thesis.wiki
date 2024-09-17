@@ -97,3 +97,48 @@ By using DT, the team at TCU was able to overcome common challenges in requireme
 -----------------------
 
 _This research lead me into thinking a tool for product owner or manager to track the involvement between developers and stakeholders to work with them instead of working for them._
+
+----------------------
+### [Teaching requirements elicitation interviews: an empirical study of learning from mistakes](https://link.springer.com/article/10.1007/s00766-019-00313-0#Abs1)
+
+Muneera Bano et al. (2018)
+
+The article explores the challenges faced by novice analysts during requirements elicitation interviews. It emphasizes the role of **learning from mistakes as a pedagogical tool to improve interview performance. The study focuses on identifying common mistakes made by students during interviews, analyzing these errors, and using corrective feedback to help students refine their skills.
+
+**Key Components of the Study:**
+
+1. **Study Objective**:
+   - The research aimed to train students in conducting more effective requirements elicitation interviews by focusing on mistakes they made during the process. The study was structured around role-playing exercises, where students conducted interviews with stakeholders, allowing them to experience realistic challenges and receive feedback on their performance.
+
+2. **Study Methodology**:
+   - The study was conducted over two semesters, involving a total of 248 students divided into groups. Each group conducted three interviews, which were analyzed to identify mistakes in real-time. Experienced researchers played the role of stakeholders to provide consistent and structured feedback.
+
+3. **Categories of Mistakes**:
+   The study identified **34 distinct mistakes** across seven key themes:
+   - **Question Formulation**: Mistakes such as asking vague, technical, or irrelevant questions were common. These errors hindered the flow of information from stakeholders.
+   - **Question Omission**: Students often failed to ask follow-up questions or omitted crucial inquiries, like stakeholder identification or business process details.
+   - **Order of Interview Questions**: Many students did not ask questions in a logical order or ended interviews abruptly without summarizing key points.
+   - **Communication Skills**: Analysts exhibited poor dialogue flow and lacked listening skills, affecting the overall quality of the interview.
+   - **Analyst Behavior**: Nervousness, overconfidence, and unprofessional conduct were observed in some groups, which negatively impacted interactions with stakeholders.
+   - **Customer Interaction**: A failure to build rapport with stakeholders was a recurring issue, making it difficult to elicit meaningful information.
+   - **Teamwork and Planning**: Poor time management and lack of coordination within teams were common, resulting in inefficient interviews.
+
+4. **Learning and Improvement**:
+   - While the study emphasized learning from mistakes through iterative interviews and feedback, improvement in areas such as **question formulation**, **interview order**, and **rapport building** was slow. Corrective feedback after each interview was designed to help students reflect on their performance and make improvements.
+
+5. **Pedagogical Approach**:
+   - The study employed **role-playing**, **corrective feedback learning**, and **authentic assessment** to simulate real-world stakeholder interactions. Students were encouraged to rehearse interviews, rotate roles within their teams, and reflect on their mistakes after each session.
+
+**Domain-Specific Challenges:**
+   - A critical aspect of the study was the **importance of domain knowledge** in improving interview performance. The students’ lack of familiarity with the specific business domain often led to poorly formulated or irrelevant questions, which hindered the quality of the elicited requirements.
+   - **Lack of domain knowledge** made it difficult for students to ask probing, domain-specific questions, which are essential for gathering detailed and accurate requirements. For example, students would ask generic questions like “What are your expectations?” without fully understanding the business context.
+   - Without domain knowledge, analysts were less equipped to uncover **tacit knowledge**—the unstated, often overlooked insights that stakeholders might not explicitly mention. This led to incomplete or ambiguous requirements.
+   - The study highlighted that domain knowledge is essential for planning interviews and organizing the information gathered during the sessions. Analysts who lacked domain expertise struggled to understand stakeholder responses and made more mistakes in areas such as question formulation and question omission.
+
+**Conclusion:**
+The study concludes that requirements elicitation interviews are challenging for novice analysts, especially when domain knowledge is lacking. Despite the structured feedback and iterative learning process, improvement was slow, particularly in critical areas like question formulation, communication, and rapport-building. The research underscores the importance of **continuous practice**, **reflective learning**, and **domain-specific understanding** in mastering the art of elicitation interviews.
+
+By categorizing common mistakes and using them as a learning tool, the study provides valuable insights for educators and trainers aiming to improve requirements elicitation skills among students and novice analysts.
+
+-------
+_Again, domain specific knowledge appears as a big problem. We need product owner/manager to constantly monitor and improve the domain knowledge in the team. It also mentions technical questions asked by students, there must be tests on developers, they tend to speak technical and it creates confusion. We literally live this problem right now at work._
