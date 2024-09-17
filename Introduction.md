@@ -1,0 +1,1 @@
+Welcome to the main page of master's thesis research for Masaryk University. This project focuses on developing an educational tool that will help developers communicate better with stakeholders on requirement elicitation interviews. Assistant Professor Bruno Rossi PhD. supervises the project.
