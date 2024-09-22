@@ -239,3 +239,63 @@ Suprisingly, I am having hard time finding a study which utilizes gpt API and cr
 
 -------------------
 
+### [ChatCoder: Chat-based Refine Requirement Improves LLMs' Code Generation](https://arxiv.org/abs/2311.00272)
+
+_Zejun Wang, Jia Li, Ge Li, Zhi Jin (2023)_
+
+#### Summary
+
+This article introduces **ChatCoder**, a method designed to enhance code generation by large language models (LLMs) through refining vague, incomplete, or ambiguous human-provided requirements via an interactive chat system. The authors aim to address the challenges posed by poor requirement articulation, which frequently leads to misinterpretation by LLMs, resulting in incorrect code generation.
+
+**Key Points:**
+
+- **Objective:**
+  - The research focuses on improving the precision, completeness, and unambiguity of requirements provided to LLMs through a chat-based dialogue system.
+  - It proposes a framework that allows the LLM to interact with human users, prompting them to refine their requirements for improved code generation results.
+
+- **Challenges with Natural Language Requirements:**
+  - Human requirements, often described in natural language, are susceptible to ambiguity, vagueness, and incompleteness. These issues can lead LLMs to generate incorrect or suboptimal code.
+  - The authors highlight that refining these requirements is necessary for achieving better alignment between human intent and LLM output.
+
+- **ChatCoder Mechanism:**
+  - **Two-Round Interaction:**
+    1. **Paraphrase and Extend:** In the first round, the LLM paraphrases the original requirements based on preset angles (e.g., key concepts, input/output requirements, edge cases, exceptions). The user then reviews and corrects the LLM's paraphrase.
+    2. **Going-Deep and Loop-Back:** In the second round, the LLM raises questions to further refine the requirements. The user answers, and the system loops back to correct any misunderstandings.
+  - **Framework Structure:**
+    - The system uses angles based on established requirement engineering practices (such as IEEE Recommended Practice for Software Requirements Specifications) to guide refinement.
+    - These angles include key concepts, method purpose, input/output requirements, edge cases, and error handling.
+  - The interaction allows for progressive refinement, ensuring both parties (the human and the LLM) achieve better clarity of the requirements before generating code.
+
+**Experimental Results:**
+
+- **Datasets Used:**
+  - The authors tested ChatCoder on the **HumanEval** and **Sanitized-MBPP** datasets.
+  - Results showed significant improvement in pass rates for code generation after using ChatCoder. For instance, the pass rate for **gpt-3.5-turbo** increased from 57.04% to 71.25% on Sanitized-MBPP.
+
+- **Performance Comparisons:**
+  - ChatCoder outperformed traditional approaches, such as free paraphrasing and free question-answering systems, in improving LLM code generation.
+  - **ChatCoder with GPT-4** achieved higher pass rates (81.10% to 90.24%) than GPT-3.5, confirming that refined requirements improve performance across LLM versions.
+
+**Human Involvement:**
+- The research emphasizes the importance of human involvement in requirement refinement. Experiments showed that entirely automated refinement (without human review) led to poorer performance compared to human-collaborative refinement through ChatCoder.
+- **Human labor savings** were observed, as users needed only to review and edit small portions of the LLM's generated text, significantly reducing the manual workload.
+
+**Case Studies:**
+  - **MBPP/91:** A refinement in output requirements, where ChatCoder helped correct a misunderstanding in returning a boolean instead of a list.
+  - **MBPP/118:** ChatCoder clarified that the function should split a string into words rather than characters.
+  - **MBPP/307:** Misinterpretation of parameters was corrected, resulting in accurate code generation after refining the input requirements.
+
+**Conclusion:**
+- ChatCoder is an effective method to refine requirements, improving LLMs' code generation performance.
+- The method highlights the importance of collaboration between LLMs and humans, and suggests that further refinement of this interaction process can lead to even better results.
+
+**Recommendations for Future Work:**
+- Further refinement of the dialogue schema to reduce errors and handle long text.
+- Testing the framework on more complex, real-world datasets.
+- Developing approaches to make ChatCoder more user-friendly for non-expert users.
+
+--------------
+
+Closest I can find for requirements elicitation. However, it requires some initial requirement statements. It also shows how improved code LLM generates with well defined requirements. I also believe developing approaches to make ChatCoder more user-friendly is a good challenge. Therefore, input is highly important, we can use emails, team chats, daily work communication channels to mimic the stakeholder.
+
+-----------
