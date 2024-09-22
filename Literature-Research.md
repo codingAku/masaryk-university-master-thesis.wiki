@@ -142,3 +142,50 @@ By categorizing common mistakes and using them as a learning tool, the study pro
 
 -------
 _Again, domain specific knowledge appears as a big problem. We need product owner/manager to constantly monitor and improve the domain knowledge in the team. It also mentions technical questions asked by students, there must be tests on developers, they tend to speak technical and it creates confusion. We literally live this problem right now at work._
+
+----------
+
+### [LadderBot: A Requirements Self-Elicitation System](https://ieeexplore.ieee.org/document/8795529)
+
+_Rietz, Maedche. (2019)_
+#### **Laddering Technique**
+
+The **laddering technique** is a cognitive method originally developed for **market research** and **psychology** to understand the motivations behind a person's choices or actions. In the context of **requirements elicitation**, it’s used to uncover **deep, underlying reasons** for user needs by continuously asking “why” questions. This process helps analysts move beyond surface-level requirements and delve into the more abstract goals or values driving the user’s demands.
+
+- **How it works**: 
+  - The technique starts with a user’s statement about a requirement (e.g., “I need a login feature”). The system then asks “why” multiple times (e.g., “Why is that important?”), digging deeper with each response to uncover more abstract needs (e.g., “Security concerns” or “User personalization”).
+  - **Reason for its use**: In traditional requirements interviews, users often provide only **explicit** or surface-level needs. The laddering technique helps uncover **tacit knowledge**—information that users may not consciously recognize but is crucial to the system’s success.
+
+- **Why laddering**: This technique was chosen because it provides a **structured way** to explore requirements systematically, ensuring that both explicit and **implicit** (unstated) needs are identified. Given the nature of software projects where stakeholders may not always be able to articulate deep requirements, the laddering technique offers a robust method for exploring these layers.
+
+#### **What is LadderBot?**
+
+**LadderBot** is a **conversational agent** designed to facilitate the self-elicitation of software requirements. It acts as an automated virtual interviewer, simulating the questioning process typically done by a requirements analyst during stakeholder interviews. The goal is to **help users articulate their needs** without requiring a human interviewer.
+
+- **Purpose**: LadderBot helps both novice and expert users articulate their software requirements by guiding them through a structured conversation that mimics the experience of talking with an expert analyst. 
+- **Functionality**: It adapts its questioning based on user responses, prompting users to think more deeply about their needs through the laddering technique.
+
+#### **How LadderBot is Implemented**
+
+LadderBot is implemented as a **rule-based conversational system**. It does not rely on advanced **machine learning** algorithms; instead, it follows a structured and predefined flow of questions that adjusts based on the user’s responses.
+
+- **Conversational Interface**: The system simulates a natural dialogue between the user and a virtual interviewer. It employs the laddering technique to repeatedly probe user responses with deeper questions, ensuring a thorough exploration of their requirements.
+  
+- **Rule-Based System**:
+  - It operates on a **rule-driven framework**, meaning that the conversation flow is guided by predefined rules based on requirements engineering methodologies. The system dynamically adjusts its questions in response to user input but within the confines of these structured rules.
+  - **Customization**: The system can adjust its questioning style depending on the user’s knowledge level (novice or expert). It ensures that users with less domain knowledge are asked simpler questions, while more experienced users are asked technical or in-depth questions.
+
+- **Iterative Feedback**:
+  - Once the system elicits initial requirements, it summarizes the user’s responses and provides feedback, allowing the user to review and refine their requirements. This iterative loop is crucial for ensuring that the final requirements are comprehensive and well thought out.
+
+
+- **Challenges**:
+  - Some users found the repeated questioning (particularly the continuous “why” prompts) **tedious**. While effective for uncovering deeper requirements, the repetitive nature of the laddering process was seen as slightly overwhelming by some users.
+  
+In conclusion, **LadderBot** presents a semi-automated solution for eliciting requirements, especially useful for projects where human analysts may not be readily available. 
+
+------------
+
+_This study is highly related to what I want to implement as well, but it is just a simple chatbot. We can definitely train AI for a pattern, and then use its ability to 'think' for more human-like answers, rather than all why? questions. Also, it can analyze when the end result - the requirement - shows up, what is wrong with it and how it can be approved based on some criteria we studied in RE classes._
+
+----------------
