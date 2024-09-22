@@ -189,3 +189,53 @@ In conclusion, **LadderBot** presents a semi-automated solution for eliciting re
 _This study is highly related to what I want to implement as well, but it is just a simple chatbot. We can definitely train AI for a pattern, and then use its ability to 'think' for more human-like answers, rather than all why? questions. Also, it can analyze when the end result - the requirement - shows up, what is wrong with it and how it can be approved based on some criteria we studied in RE classes._
 
 ----------------
+
+### **An Automated Model of Software Requirement Engineering Using GPT-3.5**
+
+_Jie Sh’ng Yeow, Muhammad Ehsan Rana, Nur Amira Abdul Majid (2024)_
+
+The paper discusses the integration of GPT-3.5 into software requirement engineering (SRE) to automate critical processes. With the rise of Artificial Intelligence (AI) in software development, the authors aim to explore GPT-3.5's capabilities, limitations, and potential applications in SRE.
+
+**Key Points:**
+
+- **Objective:**
+  - The research investigates how GPT-3.5 can automate tasks in SRE, such as creative prototyping, question generation for interviews, and surveys.
+  - Identifies strengths (e.g., creative prototyping) and limitations (e.g., domain understanding and context awareness) of GPT-3.5.
+
+- **AI and NLP in Software Development:**
+  - The paper highlights the evolving role of AI, particularly NLP, in automating repetitive and time-consuming software development tasks, with a focus on improving productivity and efficiency.
+  - GPT-3.5's introduction has generated increased interest due to its potential in automating tasks, particularly in the requirement-gathering phase of software development.
+
+- **Challenges in SRE:**
+  - Poor communication and ambiguous requirements are persistent challenges in SRE.
+  - AI is seen as a potential solution to automate the requirement-gathering process, reducing human intervention and minimizing errors.
+
+- **Survey and Interview Generation:**
+  - GPT-3.5 was tested for its ability to generate survey and interview questions for various software domains (banking, medical, college systems, and retail).
+  - The generated questions were evaluated based on readability, clarity, relevance, and completeness.
+
+**Results:**
+
+- **Readability and Evaluation:**
+  - Using Flesch Reading Ease and Flesch-Kincaid Grade Level scores, the readability of the generated survey and interview questions was found to be within the range of a college-level reader.
+  - GPT-3.5's generated questions demonstrated above-average clarity, relevance, and completeness, though certain improvements were suggested.
+
+- **Limitations:**
+  - GPT-3.5 struggled with domain-specific understanding and context awareness in some cases.
+  - While capable of generating creative and relevant questions, it showed limitations in providing industry-specific depth without detailed prompts.
+
+**Conclusion:**
+
+- GPT-3.5 has shown significant potential in automating aspects of SRE, especially in generating interview and survey questions. However, there is room for improvement in ensuring the system can handle specific domain knowledge and contextual understanding.
+- Future research should focus on refining the integration of AI tools like GPT-3.5 into broader software development frameworks to ensure seamless automation in the SRE process.
+
+**Recommendations:**
+- More detailed and specific prompts improve the accuracy and relevance of the generated questions.
+- Further refinement and training of AI models like GPT-3.5 are needed to address the identified limitations and optimize their use in real-world software development scenarios.
+
+------------------
+
+Suprisingly, I am having hard time finding a study which utilizes gpt API and creates a UI for requirements elicitation. This study basically generated some surveys and checked how readable are they. As they suggest, some improvement to ladderbot study with a smarter generative AI and a psychological technique, with feedback mechanism could be a good tool. But again, for students or for developers in the market?
+
+-------------------
+
