@@ -15,7 +15,8 @@
 
 <details open><summary>Meeting Notes</summary>
 
-- [Meeting 1 - 25.09.2024]()
+- [Meeting 1 - 25.09.2024](https://github.com/codingAku/masaryk-university-master-thesis/wiki/Meeting-%231)
+- [Meeting 2 - 07.10.2024]()
 
 </details>
 
