@@ -299,3 +299,31 @@ This article introduces **ChatCoder**, a method designed to enhance code generat
 Closest I can find for requirements elicitation. However, it requires some initial requirement statements. It also shows how improved code LLM generates with well defined requirements. I also believe developing approaches to make ChatCoder more user-friendly is a good challenge. Therefore, input is highly important, we can use emails, team chats, daily work communication channels to mimic the stakeholder.
 
 -----------
+
+Here is the summary of the paper you provided:
+
+### [Personalizing Dialogue Agents: I have a dog, do you have pets too?](https://www.aclweb.org/anthology/P18-1205/) 
+
+_Saizheng Zhang, Emily Dinan, Jack Urbanek, Arthur Szlam, Douwe Kiela, Jason Weston (2018)_
+
+#### Summary
+
+This paper introduces the **PERSONA-CHAT dataset** and presents methods for improving chit-chat models by incorporating personalized profiles into chatbot dialogue. The goal is to make conversational agents more engaging and consistent by giving them a "persona" — a set of predefined sentences that describe a character.
+
+**Materials Prepared to Train the Chatbot:**
+- The **PERSONA-CHAT dataset** consists of 164,356 utterances gathered through crowdsourcing. Workers were randomly assigned a **persona**, consisting of at least five profile sentences, and paired with another worker to engage in casual dialogue. The goal was to create natural and descriptive profiles to simulate engaging conversations.
+- Each persona was created by the workers but was unrelated to their personal lives, ensuring the dataset did not include real personal information.
+
+**Chatbot Used and Data Collection:**
+- The chatbot models were conditioned on these predefined personas. Workers were asked to both ask and answer questions to facilitate a natural exchange of information. Revisions of the personas were also collected to avoid models relying on simple word overlaps, ensuring more challenging tasks for the chatbot to generalize and interpret persona data effectively.
+  
+**Results and Evaluation Methods:**
+- The study evaluates several models, including **Seq2Seq**, **Memory Networks**, and **Starspace**, to predict the next dialogue utterance. The models were evaluated in four settings: without a persona, with the chatbot's own persona, with the partner’s persona, and with both.
+- Evaluation metrics include **perplexity**, **F1 score**, and **next utterance classification** using distractor responses.
+- Human evaluations were also conducted to assess **fluency**, **engagement**, and **consistency**. The results indicated that conditioning chatbots on persona profiles led to more consistent and engaging dialogue compared to baseline models trained on datasets like OpenSubtitles and Twitter.
+
+The **PERSONA-CHAT dataset** is proposed as a valuable resource for building more personalized and interactive dialogue agents, improving engagement by incorporating individual traits into conversational models.
+
+---------------
+No personal data! could be privacy issues. And natural conversations were kept. I more believe the data people share with their work network could be in use like emails, group chats etc etc.
+---------
