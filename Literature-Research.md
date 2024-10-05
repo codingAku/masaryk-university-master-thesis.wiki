@@ -299,6 +299,31 @@ This article introduces **ChatCoder**, a method designed to enhance code generat
 Closest I can find for requirements elicitation. However, it requires some initial requirement statements. It also shows how improved code LLM generates with well defined requirements. I also believe developing approaches to make ChatCoder more user-friendly is a good challenge. Therefore, input is highly important, we can use emails, team chats, daily work communication channels to mimic the stakeholder.
 
 -----------
+### [Is it Possible for ChatGPT to Mimic Human Annotator?](https://doi.org/10.22541/techrxiv.170259175.55207879/v1)
+
+_Oliwier Kaszyca, Przemysław Kazienko, Jan Kocoń, Igor Cichecki, Mateusz Kochanek, Dominika Szydło. (2023)_
+
+**Summary**
+
+- **Introduction:**
+  - The paper investigates ChatGPT's ability to act as a **digital annotator** in NLP tasks like **emotion recognition** and **humor detection**.
+  - **Personalization** is explored, allowing ChatGPT to adapt to annotator-specific contexts.
+
+- **Implementation:**
+  - The study uses **Doccano dataset** with Polish social media comments and **35,000 annotations** across **26 categories**.
+  - ChatGPT prompts were designed to generate **contextualized responses** based on previous annotations and personality data.
+
+- **Personalization Setup:**
+  - A **custom prompt pattern** was developed, injecting external personality traits using questionnaires such as **IPIP-BFM-20**.
+  - ChatGPT adapts responses based on personality contexts, improving annotation quality.
+
+- **Evaluation:**
+  - The results showed **ChatGPT's effectiveness** in generating annotations for controversial texts.
+  - However, **human annotators** still outperformed in subjective tasks like **humor detection**, suggesting further improvement needed in **external data setups**.
+
+--------
+Just a related work paper for introduction, no specific info other than humor detection is low.
+--------------
 
 ### [Personalizing Dialogue Agents: I have a dog, do you have pets too?](https://www.aclweb.org/anthology/P18-1205/) 
 
