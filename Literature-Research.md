@@ -321,9 +321,12 @@ _Oliwier Kaszyca, Przemysław Kazienko, Jan Kocoń, Igor Cichecki, Mateusz Kocha
   - The results showed **ChatGPT's effectiveness** in generating annotations for controversial texts.
   - However, **human annotators** still outperformed in subjective tasks like **humor detection**, suggesting further improvement needed in **external data setups**.
 
---------
+------------
+
 Just a related work paper for introduction, no specific info other than humor detection is low.
+
 --------------
+
 
 ### [Personalizing Dialogue Agents: I have a dog, do you have pets too?](https://www.aclweb.org/anthology/P18-1205/) 
 
@@ -348,7 +351,9 @@ This paper introduces the **PERSONA-CHAT dataset** and presents methods for impr
 The **PERSONA-CHAT dataset** is proposed as a valuable resource for building more personalized and interactive dialogue agents, improving engagement by incorporating individual traits into conversational models.
 
 ---------------
+
 No personal data! could be privacy issues. And natural conversations were kept. I more believe the data people share with their work network could be in use like emails, group chats etc etc.
+
 ---------
 
 ### [Evaluating and Inducing Personality in Pre-trained Language Models](https://arxiv.org/abs/2206.07550) 
