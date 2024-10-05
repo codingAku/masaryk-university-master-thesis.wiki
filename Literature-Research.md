@@ -406,4 +406,73 @@ _Guangyuan Jiang, Manjie Xu, Song-Chun Zhu, Wenjuan Han, Chi Zhang, Yixin Zhu. (
 ------
 A very important paper for dataset construction. Previous paper was introducing conversation, here there is characther analysis questions. Both should be related for a persona.
 -----------
+### [CharacterChat: Learning Towards Conversational AI with Personalized Social Support](https://arxiv.org/abs/2308.10278)
 
+_Quan Tu, Chuanqi Chen, Jinpeng Li, et al. (2023)_
+
+**Summary**
+
+- **Introduction:**
+  - CharacterChat introduces a personalized **Social Support Conversation (S2Conv)** framework using the MBTI model, providing tailored support conversations by matching users with virtual agents.
+
+- **MBTI-1024 Bank and Role-Playing:**
+  - The **MBTI-1024 Bank** includes 1024 virtual characters, each created by GPT through **persona decomposition** using MBTI profiles, including attributes like personality, memory, and growth experiences.
+
+- **Prompts and Data:**
+  - **Character Creation**: Prompts like “Create a 35-year-old ISTJ male named John” result in detailed profiles: 
+    ```json
+    {
+      "Name": "John",
+      "Personality": "ISTJ",
+      "Growth Experience": "John values structure, leads an audit team."
+    }
+    ```
+  - **Behavior Preset**: Example prompt: “If the seeker is stressed, suggest breaking tasks into steps.”
+  - **Dynamic Memory**: GPT uses specific memories (e.g., "John's audit project") to tailor responses during conversations.
+
+- **Dynamic Memory System and Evaluation:**
+  - The system reduces context complexity by dynamically selecting relevant memory based on conversation history, providing responses that align with character profiles.
+  - Conversations are evaluated on emotional improvement (EI), problem-solving (PS), and engagement (AE), with the system showing superior performance in personalized support compared to traditional models.
+
+- **Results of CharacterChat:**
+  - The system consistently achieved **87.79% MBTI accuracy** and outperformed models like ChatGPT in **emotional support** and **engagement**, proving effective in fostering personalized interactions.
+
+---------
+
+gives a solid example on how to prompt gpt for creating the persona.
+
+-------------------
+
+### [Character-LLM: A Trainable Agent for Role-Playing](https://doi.org/10.48550/arXiv.2308.10278)
+
+_Yunfan Shao, Linyang Li, Junqi Dai, Xipeng Qiu (2023)_
+
+**Summary**
+
+- **Introduction:**
+  - Character-LLM is a system for simulating historical and fictional figures like **Beethoven** or **Cleopatra** by training language models to memorize and act within their experiences and personalities.
+
+- **Data Collection:**
+  - **Profile Collection**: Character profiles were sourced from **Wikipedia** and structured to include important life events, interactions, and emotional attributes.
+  - **Scene Extraction**: From the profiles, specific **flashback scenes** were extracted, focusing on the context (location, time, people involved) and the emotional dynamics of the character.
+  - **Experience Completion**: These scenes were expanded into detailed interactions in a **script-like format**, where the character’s thoughts and dialogues were written out to reflect their inner states and actions.
+
+- **Hallucination Blocking:**
+  - To prevent **hallucinations** (generating incorrect or out-of-context information), the authors manually created **Protective Scenes**, where characters are asked questions about modern or irrelevant knowledge (e.g., Beethoven being asked about Python coding). The character responds with confusion or ignorance, ensuring they stay within their historical persona.
+
+- **Training Process:**
+  - The LLMs were fine-tuned using **1,000 to 2,000 scenes per character**, which contained dialogue turns and reflections, ensuring the model internalized the character's memories, behaviors, and emotional states.
+  - Models like **LLaMA-7B** were used as the base for these agents, trained on the collected experience data to specialize the character.
+
+- **Evaluation:**
+  - **GPT-3.5** was employed to judge the performance based on key criteria such as **Personality**, **Memorization**, **Values**, **Stability**, and **Hallucination Avoidance**. 
+  - The model was tested through **single-turn and multi-turn interviews**, comparing responses to baseline models like **Alpaca** and **Vicuna**. Character-LLM showed significant improvements in maintaining accurate portrayals of personalities and avoiding out-of-character responses.
+
+- **Conclusion:**
+  - Character-LLM demonstrates the ability to simulate believable character behaviors, with potential applications in **NPC creation** and **interactive simulations**. Future work aims to expand data and refine model capabilities.
+
+-------
+
+Concept of hallucinating and preventing fine-tuning. 
+
+------------
