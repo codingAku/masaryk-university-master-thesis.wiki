@@ -8,10 +8,10 @@ The research aims to implement a tool that accurately mimics the personas of sta
 
 Key objectives:
 
-* Perform a literature research to establish a reasoning and utilize tools and methods that mimic personas using AI, preferably within the context of requirements engineering.
+* Perform a literature review about the state of the art of methods and tools that mimic personas using AI, preferably within the context of requirements engineering.
 * Implement a functional prototype of the [ToolName].
-* Evaluate the tool where developers use the tool and collect their feedbacks.
-* Analyze the results and demosntrate the tool's effectiveness in improving elicitation outcomes.
+* Validate the tool's effectiveness in improving elicitation outcomes.
+* Evaluate the tool with a case study with developers of a software company by adopting the tool and collecting the feedback
 
 
 ## Communication Environments
