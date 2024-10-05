@@ -300,8 +300,6 @@ Closest I can find for requirements elicitation. However, it requires some initi
 
 -----------
 
-Here is the summary of the paper you provided:
-
 ### [Personalizing Dialogue Agents: I have a dog, do you have pets too?](https://www.aclweb.org/anthology/P18-1205/) 
 
 _Saizheng Zhang, Emily Dinan, Jack Urbanek, Arthur Szlam, Douwe Kiela, Jason Weston (2018)_
@@ -327,3 +325,55 @@ The **PERSONA-CHAT dataset** is proposed as a valuable resource for building mor
 ---------------
 No personal data! could be privacy issues. And natural conversations were kept. I more believe the data people share with their work network could be in use like emails, group chats etc etc.
 ---------
+
+### [Evaluating and Inducing Personality in Pre-trained Language Models](https://arxiv.org/abs/2206.07550) 
+
+_Guangyuan Jiang, Manjie Xu, Song-Chun Zhu, Wenjuan Han, Chi Zhang, Yixin Zhu. (2023)_
+
+- **Introduction:**
+  - This paper introduces the **Machine Personality Inventory (MPI)**, a tool designed to assess and induce personality in large language models (LLMs) based on the **Big Five Personality Factors** (OCEAN model).
+  - MPI provides a **standardized evaluation** of machine behaviors and presents a method called **Personality Prompting (P2)** for inducing specific personality traits in LLMs.
+
+- **Implementation Details:**
+  - MPI is built around the **Big Five Personality Traits**: **Openness**, **Conscientiousness**, **Extraversion**, **Agreeableness**, and **Neuroticism**.
+  - The inventory evaluates personality traits through **multiple-choice questions** where the models respond to statements by choosing from options like “Very Accurate” to “Very Inaccurate.”
+  - The results of these responses generate **OCEAN Scores** that measure how much a model reflects specific personality traits.
+
+- **Models Used:**
+  - LLMs used in the experiments include **BART**, **GPT-Neo**, **GPT-NeoX**, **T0++**, **Alpaca**, and **GPT-3.5**.
+  - Among these, **GPT-3.5 and Alpaca** showed the most consistent human-like personality tendencies based on their **OCEAN scores**, closely aligning with real human behavior patterns.
+
+- **Personality Induction (P2):**
+  - The **P2 method** consists of three steps:
+    1. Create a **naive prompt** based on a human-designed statement like “You are an extraverted person.”
+    2. Transform it into a **keyword prompt** by using psychological trait descriptors, selecting terms that better describe the target personality trait (e.g., "outgoing" for extraversion).
+    3. The LLM then generates a detailed description of the personality trait through a sequence of prompts, creating a **personality portrait** that induces the desired trait in the model.
+  - The P2 method is **efficient** and does not require fine-tuning the model, making it practical for inducing various personality traits in real-world applications.
+
+- **Samples from the Dataset:**
+  - MPI questions follow a template like: 
+    - **Statement**: "You have a vivid imagination."
+    - **Options**: 
+      - A. Very Accurate
+      - B. Moderately Accurate
+      - C. Neither Accurate Nor Inaccurate
+      - D. Moderately Inaccurate
+      - E. Very Inaccurate
+  - Example responses:
+    - For **Openness**: "You have a vivid imagination" — The model chooses "Very Accurate" and explains, “I have a very active imagination and often come up with creative ideas.”
+    - For **Conscientiousness**: "You tend to be lazy" — The model picks "Moderately Accurate," explaining that it has both lazy and productive moments.
+    - For **Extraversion**: "You love large parties" — The model chooses "Moderately Accurate," indicating it enjoys large parties but does not always seek them out.
+
+- **Evaluation of OCEAN Multiple-Choice Questions:**
+  - **Scoring**: For each trait, models receive scores between 1 and 5 based on their responses to questions. For example, a model that consistently chooses “Very Accurate” for statements aligned with **Openness** will receive a high score in that dimension.
+  - **Internal Consistency**: The evaluation also looks at the stability of the model’s responses across related questions. A model that consistently responds with low variance across similar questions is considered to have a stable personality.
+  - **Human Comparison**: The authors compare the models' OCEAN scores with human data, finding that **GPT-3.5** and **Alpaca** align closely with average human scores for the Big Five traits, showing near-human behavior consistency.
+
+- **Conclusion:**
+  - LLMs can be induced to exhibit consistent and human-like personality traits through the **P2 method**.
+  - This approach opens the door to more **human-like AI systems**, where behavior can be controlled based on personality factors, improving interactions in various applications.
+
+------
+A very important paper for dataset construction. Previous paper was introducing conversation, here there is characther analysis questions. Both should be related for a persona.
+-----------
+
