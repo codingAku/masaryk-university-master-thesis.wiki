@@ -22,3 +22,4 @@
 
 
 ## [Literature Research](https://github.com/codingAku/masaryk-university-master-thesis/wiki/Literature-Research)
+## [Requirement Specification](https://github.com/codingAku/masaryk-university-master-thesis/wiki/Requirement-Specification)
